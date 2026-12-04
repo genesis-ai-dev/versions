@@ -1,9 +1,9 @@
 {
-  "url": "https://github.com/genesis-ai-dev/codex/releases/download/1.108.18118/Codex-win32-x64-1.108.18118.zip",
-  "name": "1.108.18118",
-  "version": "7587bf373ff24ce58b1597a932125967633b9306",
-  "productVersion": "1.108.18118.0",
-  "hash": "2a1a602d812dc076d363561328daf2d7db6b5535",
-  "timestamp": "1796367408816",
-  "sha256hash": "fe0ffb58eb1a9d30cb697feafb6b4a5c757825a0923b22c20436b6b962b3e2b2"
+  "url": "https://github.com/genesis-ai-dev/codex/releases/download/1.108.18126/Codex-win32-x64-1.108.18126.zip",
+  "name": "1.108.18126",
+  "version": "be2ab42ba37d0e367dcf345d5ddefa51ca0130ee",
+  "productVersion": "1.108.18126.0",
+  "hash": "b64cbf35ba597db528c7492d4b9ecf6b30b55a15",
+  "timestamp": "1796412065820",
+  "sha256hash": "029f41c1011a9f31b4d4e3da8c9b98b094ec0397d4ce7ff438beebf7a2bbaecf"
 }
