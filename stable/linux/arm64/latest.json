@@ -1,9 +1,9 @@
 {
-  "url": "https://github.com/genesis-ai-dev/codex/releases/download/1.108.18126/Codex-linux-arm64-1.108.18126.tar.gz",
-  "name": "1.108.18126",
-  "version": "be2ab42ba37d0e367dcf345d5ddefa51ca0130ee",
-  "productVersion": "1.108.18126.0",
-  "hash": "a3c72eab7a5a335594e42251fb9fe78f9b1df8a6",
-  "timestamp": "1796410226579",
-  "sha256hash": "671b42b0fb609629a70e63726a95fa5252a85cacf7a2305a8492a81a8f7015fc"
+  "url": "https://github.com/genesis-ai-dev/codex/releases/download/1.108.18127/Codex-linux-arm64-1.108.18127.tar.gz",
+  "name": "1.108.18127",
+  "version": "50078a7e31ba696a03d3431265a0a562d40c8c34",
+  "productVersion": "1.108.18127.0",
+  "hash": "a81ce3c7b27c07219258f427338b014358899c64",
+  "timestamp": "1796412112192",
+  "sha256hash": "7567e2a0de65f1914718e3886d6aff81231f2516dfaa1486c8b33e6cb2b41365"
 }
