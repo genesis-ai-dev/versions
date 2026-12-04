@@ -1,9 +1,9 @@
 {
-  "url": "https://github.com/genesis-ai-dev/codex/releases/download/1.108.13184/CodexSetup-arm64-1.108.13184.exe",
-  "name": "1.108.13184",
-  "version": "924851fbe114b54bd158fe0601eca23c5e75ee2d",
-  "productVersion": "1.108.13184.0",
-  "hash": "b63ecac9bd7f600eabfb40f17598114acf259006",
-  "timestamp": "1778604807135",
-  "sha256hash": "fd6d660c4f4450e351fe5836663190795676fab841d41e2a7e35535ff653b381"
+  "url": "https://github.com/genesis-ai-dev/codex/releases/download/1.108.18118/CodexInstall-arm64-1.108.18118.exe",
+  "name": "1.108.18118",
+  "version": "7587bf373ff24ce58b1597a932125967633b9306",
+  "productVersion": "1.108.18118.0",
+  "hash": "50e6885ed13a0a8e9eabbe2e49019836241cce92",
+  "timestamp": "1796366504379",
+  "sha256hash": "b1d0c87401d7f8128acf17bad7440bdba7ec8ac1b713df8ed44e06140dfe98bf"
 }
