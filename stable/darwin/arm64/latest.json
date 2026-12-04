@@ -1,9 +1,9 @@
 {
-  "url": "https://github.com/genesis-ai-dev/codex/releases/download/1.108.18126/Codex-darwin-arm64-1.108.18126.zip",
-  "name": "1.108.18126",
-  "version": "be2ab42ba37d0e367dcf345d5ddefa51ca0130ee",
-  "productVersion": "1.108.18126.0",
-  "hash": "b49dbc05d6482333aea137473a17b57f39d4b6ad",
-  "timestamp": "1796410101128",
-  "sha256hash": "8fc11546a1fdafd1366917b09efab7e4f1400345c00fe0203c3fd7a403d2fdd7"
+  "url": "https://github.com/genesis-ai-dev/codex/releases/download/1.108.18127/Codex-darwin-arm64-1.108.18127.zip",
+  "name": "1.108.18127",
+  "version": "50078a7e31ba696a03d3431265a0a562d40c8c34",
+  "productVersion": "1.108.18127.0",
+  "hash": "51377fdbd40450f8825f412889a790b39589d55a",
+  "timestamp": "1796414594246",
+  "sha256hash": "6d99f0e3625b9f378261b6fab4123cbcbb261c1ab7f3b3426f026fd4a6801ae7"
 }
