@@ -1,9 +1,9 @@
 {
-  "url": "https://github.com/genesis-ai-dev/codex/releases/download/1.108.13184/CodexUserSetup-x64-1.108.13184.exe",
-  "name": "1.108.13184",
-  "version": "924851fbe114b54bd158fe0601eca23c5e75ee2d",
-  "productVersion": "1.108.13184.0",
-  "hash": "dab9821d12a79a6ea6c80adf58f3f8c041f70099",
-  "timestamp": "1778605913515",
-  "sha256hash": "00580f5a3087dfa8d9c55c58f38bce785477a491ff2ab4e8cd9b89d50e7cede1"
+  "url": "https://github.com/genesis-ai-dev/codex/releases/download/1.108.18118/CodexInstall-x64-1.108.18118.exe",
+  "name": "1.108.18118",
+  "version": "7587bf373ff24ce58b1597a932125967633b9306",
+  "productVersion": "1.108.18118.0",
+  "hash": "dff58f82ae46c33fd0b37f1b31d4d0c86c68c07e",
+  "timestamp": "1796367408602",
+  "sha256hash": "ca7af0f53ead8b79bc2cacb88b671c06e35c8f5891323554e942779a4ed86285"
 }

@@ -1,9 +1,9 @@
 {
-  "url": "https://github.com/genesis-ai-dev/codex/releases/download/1.108.13184/Codex-x64-updates-disabled-1.108.13184.msi",
-  "name": "1.108.13184",
-  "version": "924851fbe114b54bd158fe0601eca23c5e75ee2d",
-  "productVersion": "1.108.13184.0",
-  "hash": "6aa375d2790364bc74cb3cac3ed9179ab09875d4",
-  "timestamp": "1778605914283",
-  "sha256hash": "710ed74e656a0ccbe0da604a25ddb8394d9fd3c3bfdf3a79ff8e7812e140757f"
+  "url": "https://github.com/genesis-ai-dev/codex/releases/download/1.108.18118/Codex-x64-updates-disabled-1.108.18118.msi",
+  "name": "1.108.18118",
+  "version": "7587bf373ff24ce58b1597a932125967633b9306",
+  "productVersion": "1.108.18118.0",
+  "hash": "8cd4296f3e81268ffb891a1a373f34e00d306af1",
+  "timestamp": "1796367409269",
+  "sha256hash": "0ca3c0d3e644ae5b9a52731c59e77b201dbaff3031d955e9c7567cc651fa41e0"
 }
