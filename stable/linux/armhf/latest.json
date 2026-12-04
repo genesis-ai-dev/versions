@@ -1,9 +1,9 @@
 {
-  "url": "https://github.com/genesis-ai-dev/codex/releases/download/1.108.18126/Codex-linux-armhf-1.108.18126.tar.gz",
-  "name": "1.108.18126",
-  "version": "be2ab42ba37d0e367dcf345d5ddefa51ca0130ee",
-  "productVersion": "1.108.18126.0",
-  "hash": "7fae714b8001852936c82a41df93b841c43138dc",
-  "timestamp": "1796410340080",
-  "sha256hash": "7d6106368005b61f540e01c32f8a5806b085c04948512c2b52d88b137980b720"
+  "url": "https://github.com/genesis-ai-dev/codex/releases/download/1.108.18127/Codex-linux-armhf-1.108.18127.tar.gz",
+  "name": "1.108.18127",
+  "version": "50078a7e31ba696a03d3431265a0a562d40c8c34",
+  "productVersion": "1.108.18127.0",
+  "hash": "b88ecf48b72d7a23a3cfe6000c97babb09907348",
+  "timestamp": "1796412056326",
+  "sha256hash": "19e52843d72cc6f8e0d2013adbb539fbb6199d1cf77cf0dc7f00a51563ae5c0b"
 }
